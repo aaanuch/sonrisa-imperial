@@ -1,0 +1,2 @@
+# Los PDF son binarios: sin esto, core.autocrlf los corrompe al clonar en Windows.
+*.pdf binary
